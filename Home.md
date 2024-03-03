@@ -4,4 +4,4 @@ Created by Dana Clark.
 
 ## Directory
 
-### [Proposal](https://github.com/danaeclark/Pin-Ball-Launcher/wiki/Directory)
+### [Proposal](https://github.com/danaeclark/Pinball-Launcher/wiki/Proposal)

@@ -1,4 +1,4 @@
-Welcome to the Pin-Ball-Launcher wiki!
+Welcome to the Pinball-Launcher wiki!
 
 Created by Dana Clark.
 

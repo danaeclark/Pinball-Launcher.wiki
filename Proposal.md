@@ -9,3 +9,8 @@ My goal is to design and construct an electrical pinball launcher system for a c
 * Reevaluate launcher design where needed
 * Complete final code for the launcher
 * Integrate the system into the pinball machine project
+
+## Components
+Arduino
+Jumper Wires
+Balls

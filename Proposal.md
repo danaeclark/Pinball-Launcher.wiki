@@ -1,7 +1,7 @@
 ## Target 
 My goal is to design and construct an electrical pinball launcher system for a cardboard pinball machine. The launcher will feature a rotating mechanism controlled by a button trigger, allowing users to launch the pinball with precision and ease. The goal is to create a functional and engaging element for the pinball machine, enhancing the gameplay experience.
 
-##Project Plan
+## Project Plan
 * Design the launcher system
 * Obtain all necessary components for the launcher
 * Construct the initial set-up

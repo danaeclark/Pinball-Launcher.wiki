@@ -19,4 +19,6 @@ My goal is to design and construct an electrical pinball launcher system for a c
 * Button
 * Launcher Balls
 
+##Original Design
+
 ![Original Design](https://github.com/danaeclark/Pinball-Launcher/blob/main/IMG_0178.jpg)

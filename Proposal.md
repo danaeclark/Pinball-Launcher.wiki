@@ -14,6 +14,9 @@ My goal is to design and construct an electrical pinball launcher system for a c
 * Arduino
 * Jumper Wires
 * Resistors
-* Shooter Kit
+* Motor
+* Actuator
 * Button
 * Launcher Balls
+
+

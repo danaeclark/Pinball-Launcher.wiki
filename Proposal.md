@@ -23,6 +23,7 @@ My goal is to design and construct an electrical pinball launcher system for a c
 
 ## Solenoid Wiring
 
+
 ![Solenoid Wiring](https://github.com/danaeclark/Pinball-Launcher/blob/main/solenoid_wiring.pdf)
 
 ## Original Design

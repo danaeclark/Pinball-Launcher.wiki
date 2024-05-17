@@ -19,7 +19,7 @@ The solenoid wires were soldered directly to the 12 V battery pack and pushbutto
 <p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/ServoWiring.jpg" width="300" height="400"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/SolenoidWiring.jpg" width="400" height="400"> </p>
 
 
-<p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Ramp.jpg" width="300" height="400"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Case.jpg" width="400" height="400"> </p>
+<p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Ramp.jpg" width="400" height="400"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Case.jpg" width="400" height="400"> </p>
 
 #### Software Integration
 The solenoid was directly connected to the battery pack and pushbutton, therefore there was no need for code to operate it. The servo motor was programmed with simple Arduino IDE [code](https://github.com/danaeclark/Pinball-Launcher/blob/main/servo.ino) to rotate the proper speed and degree.

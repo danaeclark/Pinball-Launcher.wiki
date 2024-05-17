@@ -1,5 +1,3 @@
-* Arduino [Uno](https://www.elexp.com/products/arduino-uno-surface-mount-revision-3?variant=43401577496804&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoqXJ2UOSWK56hkPpfJKOKhykU4ysrEWT410LxNEd4DjRsiVdo2Hvpc&com_cvv=d30042528f072ba8a22b19c81250437cd47a2f30330f0ed03551c4efdaf3409e)
-
 * 12 Volt [Solenoid](https://www.amazon.com/dp/B07DN7L6JT?ref_=cm_sw_r_cso_sms_apin_dp_8B03TPFFXREZ43CHVK04&starsLeft=1&newPreview=1)
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/solenoid.png" width="300" height="300">
 
@@ -11,5 +9,7 @@
 
 * 12 Volt [Battery Pack](https://www.amazon.com/Portable-Securely-Batteries-Wireless-Halloween/dp/B09T6BZ4BN?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&smid=A1BD7RBSAT8SHI&th=1)
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/BatteryPack.png" width="400" height="300">
+
+* Arduino [Uno](https://www.elexp.com/products/arduino-uno-surface-mount-revision-3?variant=43401577496804&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoqXJ2UOSWK56hkPpfJKOKhykU4ysrEWT410LxNEd4DjRsiVdo2Hvpc&com_cvv=d30042528f072ba8a22b19c81250437cd47a2f30330f0ed03551c4efdaf3409e)
 
 * Jumper [Wires](https://www.sparkfun.com/products/19370)

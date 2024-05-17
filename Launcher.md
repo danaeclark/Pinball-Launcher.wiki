@@ -23,7 +23,7 @@ The solenoid wires were soldered directly to the 12 V battery pack and pushbutto
 #### Software Integration
 The solenoid was directly connected to the battery pack and pushbutton, therefore there was no need for code to operate it. The servo motor was programmed with simple Arduino IDE [code](https://github.com/danaeclark/Pinball-Launcher/blob/main/servo.ino) to rotate the proper speed and degree.
 
-<p align="center"> <[img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/ServoCode.png" width="300" height="450">  </p>
+<p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/ServoCode.png" width="300" height="450">  </p>
 
 #### Challenges and Solutions
 Testing different solenoids and circuits contributed to failed launcher attempts. Settling for a 12 V solenoid model, powered by a 12 V battery pack solved the issue of weak launching. Problems also occurred due to the weight of the solenoid on the servo motor. Securing the solenoid encasement to the servo motor with hot glue eliminated the problem.

@@ -16,10 +16,10 @@ The launcher for our pinball machine rotates 45 degrees, allowing players to sho
 #### Hardware Assembly 
 The solenoid wires were soldered directly to the 12 V battery pack and pushbutton. The servo motor was a separate system from the solenoid, connected to an Arduino Uno. The ramp and encasement was laser cut with white acrylic material and assembled with hot glue.
 
-_Wiring_
+* _Wiring_
 <p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/ServoWiring.jpg" width="300" height="400"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/SolenoidWiring.jpg" width="400" height="400"> </p>
 
-_Ramp and Case_
+* _Ramp and Case_
 <p align="center"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Ramp.jpg" width="300" height="450"> <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Case.jpg" width="350" height="450"> </p>
 
 #### Software Integration

@@ -30,7 +30,7 @@ Testing different solenoids and circuits contributed to failed launcher attempts
 
 #### Possible Improvements 
 * Light weight ramp and case material in place of the acrylic
-* More efficient push button for ease of use
+* More efficient push button 
 
 #### Cost of the Project
 

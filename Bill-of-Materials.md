@@ -18,4 +18,5 @@
 * Soldering Iron 
 * Electrical Tape
 * Hot Glue Gun
+* Scissors 
 * Pipe Cleaners (Decorations)

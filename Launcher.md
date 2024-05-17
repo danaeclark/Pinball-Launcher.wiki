@@ -28,7 +28,7 @@ The solenoid was directly connected to the battery pack and pushbutton, therefor
 #### Challenges and Solutions
 Testing different solenoids and circuits contributed to failed launcher attempts. Settling for a 12 V solenoid model, powered by a 12 V battery pack solved the issue of weak launching. Problems also occurred due to the weight of the solenoid on the servo motor. Securing the solenoid encasement to the servo motor with hot glue eliminated the problem.
 
-#### Improvements 
+#### Possible Improvements 
 * Light weight ramp and case material in place of the acrylic
 * More efficient push button for ease of use
 

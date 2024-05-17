@@ -5,7 +5,7 @@ Created by Dana Clark.
 ## Directory
 
 ### Launcher Operation
-The launcher is an important tool used to play pinball. It launches the ball into the playfield to begin the game. The player must launch the ball from the rotating shooter either up the ramp or directly onto the board by placing the ball in the launcher. The white button located on the front of the pinball machine triggers the launcher.  It has two different launching modes depending on how the user presses it. If the player presses the button hard the launcher will stay in the back position until the button is pressed again, launching the ball at a slow speed. If the player presses lightly on the button the ball will be launched harder and will not need to be pressed a second time. 
+The launcher is an important tool used to play pinball. It launches the ball into the playfield to begin the game. The player must launch the ball from the rotating shooter either up the ramp or directly onto the board by placing the ball in the launcher. The white button located on the front of the pinball machine triggers the launcher.  It has two different launching modes depending on how the user presses it. If the player presses the button hard the launcher will stay in the back position until the button is pressed again, launching the ball at a slow speed. If the player presses lightly on the button the ball will be launched harder and will not need to be pressed a second time. A video of the launcher operating can be found [here](https://youtu.be/4x5W2UMEh1o).
 
 ### Implementation
 The launcher for our pinball machine rotates 45 degrees, allowing users to shoot the ball up a ramp or directly into the play field. In total the launcher setup required a solenoid, 12 V battery pack, push button, servo motor, Arduino, ramp, and a solenoid encasement. MOre information on specific components used can be found [here](https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials).
@@ -14,7 +14,6 @@ The solenoid wires were soldered directly to the 12 V battery pack and pushbutto
 #### Software Integration
 The solenoid was directly connected to the battery pack and pushbutton, therefore there was no need for code to operate it. The servo motor was programmed with simple Arduino IDE code to rotate the the proper speed and degree.
 
-![](https://github.com/danaeclark/Pinball-Launcher/blob/main/IMG_4187.jpg)
 
 #### Challenges and Solutions
 

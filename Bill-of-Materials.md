@@ -13,3 +13,9 @@
 * Arduino [Uno](https://www.elexp.com/products/arduino-uno-surface-mount-revision-3?variant=43401577496804&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoqXJ2UOSWK56hkPpfJKOKhykU4ysrEWT410LxNEd4DjRsiVdo2Hvpc&com_cvv=d30042528f072ba8a22b19c81250437cd47a2f30330f0ed03551c4efdaf3409e)
 
 * Jumper [Wires](https://www.sparkfun.com/products/19370)
+
+**Additional Materials**
+* Soldering Iron 
+* Electrical Tape
+* Hot Glue Gun
+* Pipe Cleaners (Decorations)

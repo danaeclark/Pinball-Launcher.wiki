@@ -18,5 +18,6 @@ The solenoid was directly connected to the battery pack and pushbutton, therefor
 
 
 ### Appendix
-### [Proposal](https://github.com/danaeclark/Pinball-Launcher/wiki/Proposal)
-### [Bill of Materials] 
+## [Proposal](https://github.com/danaeclark/Pinball-Launcher/wiki/Proposal)
+## [Bill of Materials] (https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials)
+

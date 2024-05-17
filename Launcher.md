@@ -7,7 +7,7 @@ Created by Dana Clark.
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/PinballMachine.jpg" width="400" height="500">
 </p>
 
-The launcher is an important tool for pinball, used to shoot the ball into the playfield to begin the game. For our machine, the player must launch the ball from the rotating shooter either up the ramp or directly onto the board by placing the ball in the launcher. The white button located on the front of the pinball machine triggers the launcher.  It has two different launching modes depending on how the user presses it. If the player presses the button hard the launcher will stay in the back position until the button is pressed again, launching the ball at a slow speed. If the player presses lightly on the button the ball will be launched harder and will not need to be pressed a second time. A video of the launcher operating can be found [here](https://youtu.be/4x5W2UMEh1o).
+The launcher is an important tool for pinball, used to shoot the ball into the playfield to begin the game. For our machine, the player must launch the ball from the rotating shooter either up the ramp or directly onto the board by placing the ball in the launcher. The white button located on the front of the pinball machine triggers the launcher.  It has two different launching modes depending on how the user presses it. If the player presses the button hard, the launcher will stay in the back position until the button is pressed again, launching the ball at a slow speed. If the player presses lightly on the button, the ball will be launched harder and will not need to be pressed a second time. A video of the launcher in operation can be found [here](https://youtu.be/4x5W2UMEh1o).
 
 
 ## Implementation

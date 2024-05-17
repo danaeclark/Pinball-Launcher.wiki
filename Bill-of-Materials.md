@@ -1,4 +1,4 @@
-* Arduino Uno [R3](https://www.amazon.com/ATmega328P-Arduino-Compatible-Arduino-Voltage-Compatible/dp/B0CNH9D8VJ/ref=asc_df_B0CNH9D8VJ/?tag=hyprod-20&linkCode=df0&hvadid=693310954762&hvpos=&hvnetw=g&hvrand=10739783651856757991&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015833&hvtargid=pla-2295225859398&psc=1&mcid=88a84911e53e3955b6a2ee28d363e528&gad_source=4&gclid=Cj0KCQjw3ZayBhDRARIsAPWzx8qAMHNoYXDKIf_iXr5nfXR0EcqQVBXw9D7t-ie3cPymzZ2rA69srMAaAuNrEALw_wcB)
+* Arduino [Uno](https://www.elexp.com/products/arduino-uno-surface-mount-revision-3?variant=43401577496804&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoqXJ2UOSWK56hkPpfJKOKhykU4ysrEWT410LxNEd4DjRsiVdo2Hvpc&com_cvv=d30042528f072ba8a22b19c81250437cd47a2f30330f0ed03551c4efdaf3409e)
 
 * 12 Volt [Solenoid](https://www.amazon.com/dp/B07DN7L6JT?ref_=cm_sw_r_cso_sms_apin_dp_8B03TPFFXREZ43CHVK04&starsLeft=1&newPreview=1)
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/solenoid.png" width="300" height="300">

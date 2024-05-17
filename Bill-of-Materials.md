@@ -1,6 +1,6 @@
 * Arduino Uno [R3](https://www.amazon.com/ATmega328P-Arduino-Compatible-Arduino-Voltage-Compatible/dp/B0CNH9D8VJ/ref=asc_df_B0CNH9D8VJ/?tag=hyprod-20&linkCode=df0&hvadid=693310954762&hvpos=&hvnetw=g&hvrand=10739783651856757991&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015833&hvtargid=pla-2295225859398&psc=1&mcid=88a84911e53e3955b6a2ee28d363e528&gad_source=4&gclid=Cj0KCQjw3ZayBhDRARIsAPWzx8qAMHNoYXDKIf_iXr5nfXR0EcqQVBXw9D7t-ie3cPymzZ2rA69srMAaAuNrEALw_wcB)
-
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/Arduino.png" width="300" height="300">
+
 
 * 12 Volt [Battery Pack](https://www.amazon.com/Portable-Securely-Batteries-Wireless-Halloween/dp/B09T6BZ4BN?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&smid=A1BD7RBSAT8SHI&th=1)
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/BatteryPack.png" width="400" height="300">

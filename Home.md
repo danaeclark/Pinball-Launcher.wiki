@@ -7,7 +7,7 @@ Created by Dana Clark.
 ### Launcher Operation
 The launcher is an important tool used to play pinball. It launches the ball into the playfield to begin the game. The player must launch the ball from the rotating shooter either up the ramp or directly onto the board by placing the ball in the launcher. The white button located on the front of the pinball machine triggers the launcher.  It has two different launching modes depending on how the user presses it. If the player presses the button hard the launcher will stay in the back position until the button is pressed again, launching the ball at a slow speed. If the player presses lightly on the button the ball will be launched harder and will not need to be pressed a second time. A video of the launcher operating can be found [here](https://youtu.be/4x5W2UMEh1o).
 
-![](https://github.com/danaeclark/Pinball-Launcher/blob/main/IMG_4314.jpg)
+<img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/IMG_4314.jpg)" width="500" height="500">
 
 ### Implementation
 The launcher for our pinball machine rotates 45 degrees, allowing users to shoot the ball up a ramp or directly into the play field. In total the launcher setup required a solenoid, 12 V battery pack, push button, servo motor, Arduino, ramp, and a solenoid encasement. MOre information on specific components used can be found [here](https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials).

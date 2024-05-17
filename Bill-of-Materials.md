@@ -1,4 +1,4 @@
-* Arduino Uno 
+* Arduino [Uno](https://www.amazon.com/ATmega328P-Arduino-Compatible-Arduino-Voltage-Compatible/dp/B0CNH9D8VJ/ref=asc_df_B0CNH9D8VJ/?tag=hyprod-20&linkCode=df0&hvadid=693310954762&hvpos=&hvnetw=g&hvrand=10739783651856757991&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015833&hvtargid=pla-2295225859398&psc=1&mcid=88a84911e53e3955b6a2ee28d363e528&gad_source=4&gclid=Cj0KCQjw3ZayBhDRARIsAPWzx8qAMHNoYXDKIf_iXr5nfXR0EcqQVBXw9D7t-ie3cPymzZ2rA69srMAaAuNrEALw_wcB)
 * 12 Volt [Battery Pack](https://www.amazon.com/Portable-Securely-Batteries-Wireless-Halloween/dp/B09T6BZ4BN?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&smid=A1BD7RBSAT8SHI&th=1)
 * 12 Volt [Solenoid](https://www.amazon.com/dp/B07DN7L6JT?ref_=cm_sw_r_cso_sms_apin_dp_8B03TPFFXREZ43CHVK04&starsLeft=1&newPreview=1)
 * 3 Amp Push Button

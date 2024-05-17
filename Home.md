@@ -14,6 +14,8 @@ The solenoid wires were soldered directly to the 12 V battery pack and pushbutto
 #### Software Integration
 The solenoid was directly connected to the battery pack and pushbutton, therefore there was no need for code to operate it. The servo motor was programmed with simple Arduino IDE code to rotate the the proper speed and degree.
 
+![](https://github.com/danaeclark/Pinball-Launcher/blob/main/IMG_4187.jpg)
+
 #### Challenges and Solutions
 
 

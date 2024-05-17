@@ -54,6 +54,6 @@ Testing different solenoids and circuits contributed to failed launcher attempts
 
 
 ### Appendix
-#### [Proposal](https://github.com/danaeclark/Pinball-Launcher/wiki/Proposal)
+#### [Original Proposal](https://github.com/danaeclark/Pinball-Launcher/wiki/Proposal)
 #### [Bill of Materials](https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials)
 

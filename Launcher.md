@@ -11,7 +11,7 @@ The launcher is an important tool used to play pinball, used to shoot the ball i
 
 
 ## Implementation
-The launcher for our pinball machine rotates 75 degrees, allowing players to shoot the ball up a ramp or directly into the play field. In total the launcher setup required a solenoid, 12 V battery pack, push button, servo motor, Arduino, ramp, and a solenoid encasement. More information on specific components used can be found [here](https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials).
+The launcher for the pinball machine rotates 75 degrees, allowing players to shoot the ball up a ramp or directly into the play field. In total the launcher setup required a solenoid, 12 V battery pack, push button, servo motor, Arduino, ramp, and a solenoid encasement. More information on specific components used can be found [here](https://github.com/danaeclark/Pinball-Launcher/wiki/Bill-of-Materials).
 #### Hardware Assembly 
 The solenoid wires were soldered directly to the 12 V battery pack and pushbutton. The servo motor was a separate system from the solenoid, connected to an Arduino Uno. The [ramp](https://github.com/danaeclark/Pinball-Launcher/blob/main/Ramp.jpg) and [encasement](https://github.com/danaeclark/Pinball-Launcher/blob/main/Case.jpg) was laser cut with white acrylic material and assembled with hot glue.
 

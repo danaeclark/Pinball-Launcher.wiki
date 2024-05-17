@@ -4,7 +4,7 @@
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/BatteryPack.png" width="400" height="300">
 
 * 12 Volt [Solenoid](https://www.amazon.com/dp/B07DN7L6JT?ref_=cm_sw_r_cso_sms_apin_dp_8B03TPFFXREZ43CHVK04&starsLeft=1&newPreview=1)
-<img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/solenoid.png" width="500" height="500">
+<img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/solenoid.png" width="300" height="300">
 
 * 3 Amp Push [Button](https://www.digikey.com/en/products/detail/e-switch/RP3502MBRED/280457?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Low%20ROAS%20Categories&utm_term=&utm_content=&utm_id=go_cmp-20243063506_adg-_ad-__dev-c_ext-_prd-280457_sig-Cj0KCQjw3ZayBhDRARIsAPWzx8pIQ_8nRf63puaL6_Zekzjjg5l0kUxawpXyhdz7heaVhd42wJ0P_aUaAkQJEALw_wcB&gad_source=4&gclid=Cj0KCQjw3ZayBhDRARIsAPWzx8pIQ_8nRf63puaL6_Zekzjjg5l0kUxawpXyhdz7heaVhd42wJ0P_aUaAkQJEALw_wcB)
 <img src="https://github.com/danaeclark/Pinball-Launcher/blob/main/PushButton.png" width="500" height="500">
